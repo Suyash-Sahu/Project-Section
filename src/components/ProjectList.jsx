@@ -3,46 +3,46 @@ import { ProjectCard } from './ProjectCard';
 
 export const projects = [
   <ProjectCard
+    key="code-editor"
+    title="Code Editor"
+    description="A web-based code editor with syntax highlighting and real-time preview."
+    sourceLink="https://github.com/Suyash-Sahu/code-editor"
+  />,
+  <ProjectCard
     key="secure-chat"
-    title="Secure Chat Application with Steganography Detection"
-    description="Real-time chat app with file steganography detection, JWT, and OTP verification."
-    liveLink="https://your-live-demo-link.com"
-    sourceLink="https://github.com/yourusername/secure-chat"
+    title="Secure Chat"
+    description="A secure real-time chat application with encryption features."
+    liveLink="https://securechat-ksse.onrender.com/"
   />,
   <ProjectCard
-    key="ai-code-ide"
-    title="AI-Powered Code Editor IDE"
-    description="Web-based IDE with AI code suggestions and real-time compiler."
-    liveLink="https://your-live-demo-link.com"
-    sourceLink="https://github.com/yourusername/ai-code-ide"
+    key="portfolio"
+    title="Portfolio"
+    description="Personal portfolio website showcasing projects and skills."
+    liveLink="https://suyashsahu.netlify.app/"
   />,
   <ProjectCard
-    key="ecommerce-platform"
-    title="Full-Stack E-commerce Platform"
-    description="Modern e-commerce solution with React, Node.js, and MongoDB."
-    liveLink="https://your-live-demo-link.com"
-    sourceLink="https://github.com/yourusername/ecommerce-platform"
+    key="club-omnitrix"
+    title="Club Website Omnitrix"
+    description="Interactive club website with Omnitrix theme and animations."
+    liveLink="https://club-omnitrix.netlify.app/"
   />,
   <ProjectCard
-    key="fitness-tracker"
-    title="Fitness Tracker Mobile App"
-    description="Cross-platform mobile app for tracking workouts and nutrition."
-    liveLink="https://your-live-demo-link.com"
-    sourceLink="https://github.com/yourusername/fitness-tracker"
+    key="e-sports-management"
+    title="E-Sports Management"
+    description="Comprehensive management system for e-sports tournaments and teams."
+    sourceLink="https://github.com/Suyash-Sahu/E-Sports-Management"
   />,
   <ProjectCard
-    key="weather-dashboard"
-    title="Interactive Weather Dashboard"
-    description="Real-time weather visualization with forecasting and alerts."
-    liveLink="https://your-live-demo-link.com"
-    sourceLink="https://github.com/yourusername/weather-dashboard"
+    key="stay-fit"
+    title="Stay Fit"
+    description="Fitness tracking application to monitor workouts and nutrition."
+    sourceLink="https://github.com/Suyash-Sahu/StayFit"
   />,
   <ProjectCard
-    key="portfolio-website"
-    title="Personal Portfolio Website"
-    description="Responsive portfolio showcasing skills and projects with animations."
-    liveLink="https://your-live-demo-link.com"
-    sourceLink="https://github.com/yourusername/portfolio-website"
+    key="bhashamitra"
+    title="BhashaMitra"
+    description="Language translation and learning application."
+    liveLink="https://bhashamitra.netlify.app/"
   />,
 ];
 
